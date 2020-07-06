@@ -1,0 +1,1 @@
+Orbitflow’s systems can be integrated quickly, using an iframe, to process lead application. The following HTML element is used to embed our system into your existing architecture:
