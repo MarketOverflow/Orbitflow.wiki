@@ -2,12 +2,7 @@ Lead API can be used to submit a lead to Orbitflow for processing/selling. The r
 
 URL: https://orbitflow.com.au/api/lead
 
-### Authentication
-Authentication is performed via Http Basic Auth. Provide your credentials by using base64 encoding of username and password joined by a single colon. This value must be supplied in the request header “Authorization: Basic <credentials>”. 
-
-Example Credentials: Username: {yourusername} Password: {yourpassword}
-
-Request Header: Authorization: Basic eW91cnVzZXJuYW1lOnlvdXJwYXNzd29yZA==
+### [Authentication](https://github.com/MarketOverflow/Orbitflow/wiki/Authentication)
 
 ### Sample Parameters
 ```json
