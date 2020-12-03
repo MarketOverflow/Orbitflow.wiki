@@ -1,4 +1,3 @@
-## Lead API
 Lead API can be used to submit a lead to Orbitflow for processing/selling. The resource is secured using Http Basic Auth. 
 
 URL: https://orbitflow.com.au/api/lead
