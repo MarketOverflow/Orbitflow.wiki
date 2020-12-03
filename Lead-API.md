@@ -143,3 +143,105 @@ Request Header: Authorization: Basic eW91cnVzZXJuYW1lOnlvdXJwYXNzd29yZA==
 | errors                   | array     | error messages if any                                   |
 | status                   | string    | status of the request                                   |
 | statusCode               | string    | status code if applicable                               |
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Success Response
+```json
+{
+   "data":{
+      "leadId":17,
+      "offers":{
+         "loanAmount":300,
+         "lenderResult":[
+            {
+               "name":"Jacaranda SACC",
+               "loanAmount":"$2,100 - $10,000",
+               "loanTerm":"1 - 2 years ",
+               "interestRate":"From 12% p.a.",
+               "comparisonRate":"From 17.44%",
+               "decimalComparisonRate":17.44,
+               "decimalInterestRate":12,
+               "decimalLoanAmount":2100,
+               "decimalLoanTerm":1,
+               "securedLoanOption":true,
+               "disclaimer":"This comparison rate is true only for the examples given and may 
+not include all fees and charges. Different terms, fees or other loan amounts might result in a different comparison rate with the lender that finances your loan.",
+               "criteria":[
+                  "Requested Loan Amount",
+                  "Minimum Age",
+                  "Minimum Credit Score",
+                  "Minimum Length of Employment",
+                  "Purpose of Loan"
+               ],
+               "links":[
+                  {
+                     "href":"https://localhost:4455/api/lead/offers?LeadId=MTc&LenderId=MQ",
+                     "rel":"lead_post_offer",
+                     "method":"POST"
+                  }
+               ]
+            }
+         ]
+      },
+      "links":[
+         {
+            "href":"https://localhost:4455/offers?lead=MTc",
+            "rel":"lead_offers",
+            "method":"GET"
+         }
+      ]
+   },
+   "errors":[
+      
+   ],
+   "status":"Success",
+   "statusCode":"0"
+}
+```
+| Parameter                                        | Data Type | Description                                                                             |
+|--------------------------------------------------|-----------|-----------------------------------------------------------------------------------------|
+| data                                             | object    | the container of the response value                                                     |
+| data.leadId                                      | int       | lead ID for reference                                                                   |
+| data.offers                                      | object    | the containers of offers response                                                       |
+| data.offers.loanAmount                           | int       | the loan amount                                                                         |
+| data.offer.lenderResult                          | array     | list of lenders and their loan informations                                             |
+| data.offer.lenderResult[].name                   | string    | name of lender                                                                          |
+| data.offer.lenderResult[].loanAmount             | string    | range of loan amount                                                                    |
+| data.offer.lenderResult[].loanTerm               | string    | loan terms                                                                              |
+| data.offer.lenderResult[].interestRate           | string    | interest rate                                                                           |
+| data.offer.lenderResult[].comparisonR ate        | string    | comparison rate                                                                         |
+| data.offer.lenderResult[].decimalCom parisonRate | decimal   | comparison rate                                                                         |
+| data.offer.lenderResult[].decimalInter estRate   | decimal   | interest rate                                                                           |
+| data.offer.lenderResult[].decimalLoan Amount     | decimal   | loan amount                                                                             |
+| data.offer.lenderResult[].securedLoan Option     | bool      | secured loan option                                                                     |
+| data.offer.lenderResult[].disclaimer             | string    | disclaimer                                                                              |
+| data.offer.lenderResult[].criteria               | array     | list of criteria for loaning                                                            |
+| data.offer.lenderResult[].links                  | object    | container of url you can post or navigate to                                            |
+| data.offer.lenderResult[].links.href             | string    | url where you can post data to orbitflow in case you want to create your own offer page |
+| data.offer.lenderResult[].links.rel              |           | rel                                                                                     |
+| data.offer.lenderResult[].links.method           |           | http method                                                                             |
+| links                                            | object    | the containers of url you can post or navigate to                                       |
+| links.href                                       | string    | url of offer page in case you want to use orbitflow offer page                          |
+| links.rel                                        | string    | rel                                                                                     |
+| links.method                                     | string    | http method                                                                             |
+| errors                                           | array     | error messages if any                                                                   |
+| status                                           | string    | status of the request                                                                   |
+| statusCode                                       | string    | status code if applicable                                                               |
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Validation Error Response
+```json
+{
+   "data":null,
+   "errors":[
+      "LoanReason is invalid."
+   ],
+   "status":"Error",
+   "statusCode":"99"
+}
+```
+
+| Parameter   | Data Type | Description                         |
+|-------------|-----------|-------------------------------------|
+| data        | object    | the container of the response value |
+| errors      | array     | error messages if any               |
+| status      | string    | status of the request               |
+| statusCode  | string    | status code if applicable           |
