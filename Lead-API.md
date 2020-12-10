@@ -226,7 +226,41 @@ not include all fees and charges. Different terms, fees or other loan amounts mi
 {
    "data":null,
    "errors":[
+      "First name is required."
       "LoanReason is invalid."
+   ],
+   "status":"Error",
+   "statusCode":"99"
+}
+```
+When id parameters are invalid.
+```json
+{
+   "data":null,
+   "errors":[
+      "Invalid id."
+   ],
+   "status":"Error",
+   "statusCode":"99"
+}
+```
+When the data is already submitted to the lender.
+```json
+{
+   "data":null,
+   "errors":[
+      "We're already in the process of submitting your data to this lender. We'll notify you when this is completed.."
+   ],
+   "status":"Error",
+   "statusCode":"99"
+}
+```
+When updating the loan amount is not allowed for the client
+```json
+{
+   "data":null,
+   "errors":[
+      "Update loan amount not allowed."
    ],
    "status":"Error",
    "statusCode":"99"
