@@ -255,6 +255,7 @@ When the data is already submitted to the lender.
    "statusCode":"99"
 }
 ```
+
 When updating the loan amount is not allowed for the client
 ```json
 {
@@ -267,12 +268,31 @@ When updating the loan amount is not allowed for the client
 }
 ```
 
+
 | Parameter   | Data Type | Description                         |
 |-------------|-----------|-------------------------------------|
 | data        | object    | the container of the response value |
 | errors      | array     | error messages if any               |
 | status      | string    | status of the request               |
 | statusCode  | string    | status code if applicable           |
+
+### Update loan amount
+After submitting a lead, you can get new offers by updating the loan amount.
+
+URL: "api/lead/updateloanamount"
+
+```json
+{
+   "leadId": 1,
+   "loanAmount": 20
+}
+```
+| Parameter  | Data type | Description             |
+|------------|-----------|-------------------------|
+| leadId     | integer   | id of the existing lead |
+| loanAmount | integer   |                         |
+
+See response section for references.
 
 ### Status Codes
 | Status Code | Description       |
