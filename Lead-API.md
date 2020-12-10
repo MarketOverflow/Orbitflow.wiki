@@ -239,3 +239,9 @@ not include all fees and charges. Different terms, fees or other loan amounts mi
 | errors      | array     | error messages if any               |
 | status      | string    | status of the request               |
 | statusCode  | string    | status code if applicable           |
+
+### Status Codes
+| Status Code | Description       |
+|-------------|-------------------|
+| 0           | Success           |
+| 99          | Error             |
