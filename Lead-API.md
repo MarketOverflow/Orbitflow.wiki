@@ -278,6 +278,9 @@ When updating the loan amount is not allowed for the client
 | status      | string    | status of the request               |
 | statusCode  | string    | status code if applicable           |
 
+### Conditional on employment
+If employment status is unemployed or centerlink, parameter is optional, otherwise it's required.
+
 ### Update loan amount
 After submitting a lead, you can get new offers by updating the loan amount.
 
