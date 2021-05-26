@@ -63,12 +63,12 @@ URL: https://orbitflow.com.au/api/lead
 | homeOwnershipStatus  | string  | **Required.**<br>Values:<br>Rent<br>Own<br>Living with Friends/Family |
 | employmentStatus     | string  | **Required.**<br>Values:<br>Full Time<br>Part Time<br>Self-Employed<br>Centrelink<br>Unemployed<br>Casual |
 | employmentDuration   | string  | **Required.**<br>Values:<br>Less than 3 months<br>3 months to 1 year<br>More than 1 year |
-| employerName         | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise required                  |
-| jobTitle             | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise required                |
-| monthlyIncome        | decimal | Optional if Employment Status is Centrelink or Unemployed, otherwise required                 |
-| paymentFrequency     | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise required <br>Values:<br>Weekly<br>Fortnightly<br>Monthly |
-| paymentMethod        | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise required <br>Values:<br>Direct Deposit<br>Paper Cheque |
-| nextPayDateUtc       | date    | Optional if Employment Status is Centrelink or Unemployed, otherwise required <br> See conditional on employment section.                 |
+| employerName         | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise **required**                  |
+| jobTitle             | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise **required**                |
+| monthlyIncome        | decimal | Optional if Employment Status is Centrelink or Unemployed, otherwise **required**                 |
+| paymentFrequency     | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise **required** <br>Values:<br>Weekly<br>Fortnightly<br>Monthly |
+| paymentMethod        | string  | Optional if Employment Status is Centrelink or Unemployed, otherwise **required** <br>Values:<br>Direct Deposit<br>Paper Cheque |
+| nextPayDateUtc       | date    | Optional if Employment Status is Centrelink or Unemployed, otherwise **required** <br> See conditional on employment section.                 |
 
 ### Possible Responses
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A. If the lead submitted do not include bank statements
@@ -277,9 +277,6 @@ When updating the loan amount is not allowed for the client
 | errors      | array     | error messages if any               |
 | status      | string    | status of the request               |
 | statusCode  | string    | status code if applicable           |
-
-### Conditional on employment
-If employment status is unemployed or centerlink, parameter is optional, otherwise it's required.
 
 ### Update loan amount
 After submitting a lead, you can get new offers by updating the loan amount.
