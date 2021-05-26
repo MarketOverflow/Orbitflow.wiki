@@ -63,12 +63,12 @@ URL: https://orbitflow.com.au/api/lead
 | homeOwnershipStatus  | string  | **Required.**<br>Values:<br>Rent<br>Own<br>Living with Friends/Family |
 | employmentStatus     | string  | **Required.**<br>Values:<br>Full Time<br>Part Time<br>Self-Employed<br>Centrelink<br>Unemployed<br>Casual |
 | employmentDuration   | string  | **Required.**<br>Values:<br>Less than 3 months<br>3 months to 1 year<br>More than 1 year |
-| employerName         | string  | **Conditional on employment**                  |
-| jobTitle             | string  | **Conditional on employment**                  |
-| monthlyIncome        | decimal | **Conditional on employment**                  |
-| paymentFrequency     | string  | **Conditional on employment**<br>Values:<br>Weekly<br>Fortnightly<br>Monthly |
-| paymentMethod        | string  | **Conditional on employment**<br>Values:<br>Direct Deposit<br>Paper Cheque |
-| nextPayDateUtc       | date    | **Conditional on employment**                  |
+| employerName         | string  | ** *Conditional on employment** <br> See conditional on employment section.                  |
+| jobTitle             | string  | ** *Conditional on employment** <br> See conditional on employment section.                 |
+| monthlyIncome        | decimal | ** *Conditional on employment** <br> See conditional on employment section.                 |
+| paymentFrequency     | string  | ** *Conditional on employment** <br> See conditional on employment section. <br>Values:<br>Weekly<br>Fortnightly<br>Monthly |
+| paymentMethod        | string  | ** *Conditional on employment** <br> See conditional on employment section.<br>Values:<br>Direct Deposit<br>Paper Cheque |
+| nextPayDateUtc       | date    | ** *Conditional on employment** <br> See conditional on employment section.                 |
 
 ### Possible Responses
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A. If the lead submitted do not include bank statements
